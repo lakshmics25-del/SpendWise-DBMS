@@ -19,4 +19,4 @@ SpendWise is a personal expense tracking application that helps users manage exp
 - Dynamic Data Rendering
 
 ## Developed By
-Frontend Developer: Lakshmi
+Frontend Developer: <your name>
